@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RAG Intelligence - Document Query System</title>
+    <link rel="stylesheet" href="/static/style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🤖</text></svg>">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <h1>🤖 RAG Intelligence</h1>
+            <p>Intelligent Document Query System</p>
+            <div class="status-indicator" id="statusIndicator">
+                System Ready
+            </div>
+        </div>
+
+        <!-- Chat Container -->
+        <div class="chat-container" id="chatContainer">
+            <div class="message bot-message">
+                <div class="message-content">
+                    👋 Welcome! I'm your intelligent document assistant. Ask me anything about your uploaded documents and I'll provide accurate, contextual answers.
+                </div>
+                <div class="message-time" id="welcomeTime"></div>
+            </div>
+        </div>
+
+        <!-- Input Section -->
+        <div class="input-container">
+            <input 
+                type="text" 
+                class="question-input" 
+                id="questionInput" 
+                placeholder="Ask a question about your documents..."
+                maxlength="500"
+            >
+            <button class="ask-btn" id="askButton" onclick="askQuestion()">
+                Ask
+            </button>
+        </div>
+
+        <!-- Predefined Questions -->
+        <div class="predefined-questions">
+            <h3>💡 Quick Questions:</h3>
+            <div class="question-chips">
+                <button class="question-chip" onclick="setQuestion('What is the grace period for premium payment?')">
+                    Grace Period
+                </button>
+                <button class="question-chip" onclick="setQuestion('What is the waiting period for pre-existing diseases?')">
+                    PED Waiting Period
+                </button>
+                <button class="question-chip" onclick="setQuestion('Does this policy cover maternity expenses?')">
+                    Maternity Coverage
+                </button>
+                <button class="question-chip" onclick="setQuestion('What is the No Claim Discount percentage?')">
+                    No Claim Discount
+                </button>
+                <button class="question-chip" onclick="setQuestion('How is a Hospital defined?')">
+                    Hospital Definition
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
