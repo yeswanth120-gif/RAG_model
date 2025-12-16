@@ -43,7 +43,7 @@ print(f"   - Pinecone: {PINECONE_API_KEY[:10]}...")
 print(f"   - OpenRouter: {OPENROUTER_API_KEY[:10]}...")
 
 # Initialize RAG components
-print("🚀 Initializing RAG system...")
+print("🚀 Initializing RAG SYSTEM...")
 
 try:
     # Initialize embedding model
